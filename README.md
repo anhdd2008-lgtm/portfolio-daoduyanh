@@ -14,5 +14,5 @@ Portfolio học phần **Nhập môn Công nghệ số và Ứng dụng Trí tu�
   - Kính lúp xem ảnh Polaroid (Lightbox) & bảng bưu thiếp lưu bút (`localStorage`)
 
 ## Triển khai
-- Xem trực tiếp qua GitHub Pages: `https://anhdd2008-lgtm.github.io/portfolio-vintage/`
+- Xem trực tiếp qua GitHub Pages: `https://anhdd2008-lgtm.github.io/portfolio-daoduyanh/`
 - Tệp chạy độc lập: `vintage-portfolio-standalone.html`
