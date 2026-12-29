@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://anhdd2008-lgtm.github.io/portfolio-daoduyanh/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://anhdd2008-lgtm.github.io/portfolio-daoduyanh/assets/hus-t1-vintage.jpg</image:loc>
+      <image:title>Tòa nhà T1 Trường Đại học Khoa học Tự nhiên - ĐHQGHN (HUS-VNU)</image:title>
+    </image:image>
+  </url>
+</urlset>

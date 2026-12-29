@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://anhdd2008-lgtm.github.io/portfolio-daoduyanh/sitemap.xml

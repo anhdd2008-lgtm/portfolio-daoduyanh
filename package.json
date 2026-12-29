@@ -1,0 +1,19 @@
+{
+  "name": "portfolio-vintage",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Đào Duy Anh · Sổ tay Portfolio Vintage · CNTT & AI",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check app.js && node --check data.js",
+    "lint": "node --check server.js && node --check app.js && node --check data.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mammoth": "^1.13.1",
+    "pdfjs-dist": "^6.5.438",
+    "sanitize-html": "^2.19.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Đào Duy Anh · Portfolio Vintage",
+  "description": "Portfolio học phần Nhập môn Công nghệ số & Ứng dụng Trí tuệ nhân tạo của Đào Duy Anh (HUS-VNU, K71) — thiết kế sổ tay vintage tương tác.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
